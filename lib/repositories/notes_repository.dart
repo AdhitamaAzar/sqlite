@@ -1,5 +1,5 @@
 import 'package:hive/hive.dart';
-import './models/note.dart';
+import '../models/note.dart';
 
 class NotesRepository {
   final Box notesBox;
